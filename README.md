@@ -22,7 +22,8 @@ La culpa era del rey. Así que el rey salió solo, con el puñal de su padre, y 
 
 ## Qué tiene
 
-- **Siete tierras** muy distintas, cinco de ellas en el orden que quieras.
+- **Siete tierras** muy distintas, cinco de ellas en el orden que quieras. Cada una con sus propias piezas: setas que rebotan, norias, piedras de luna, campanas que calman el mar, pasillos a oscuras y una marea negra que te persigue torre arriba.
+- **Seis duelos** con criaturas viejas a mitad de camino y **veintiún trisqueles** de oro escondidos.
 - **Siete guardianes**, desde el Lobishome hasta una Coca que ocupa la pantalla entera.
 - **Leyendas animadas**: antes de cada combate, lo que cuenta la gente. Después, la verdad.
 - **Treinta criaturas** de la tradición gallega: meigas, ánimas, trasgos, mouros y la Santa Compaña.
