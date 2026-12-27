@@ -6,9 +6,9 @@
 
 Videojuego de acción y plataformas en píxel, gótico y gallego. Se juega gratis en el navegador, con teclado o con mando.
 
-**Versión 2.0** · En castellano, gallego e inglés · *Dispoñible en galego* · *Available in English*
+**Versión 2.1** · En castellano, gallego e inglés · *Dispoñible en galego* · *Available in English*
 
-### [Jugar ahora](https://USUARIO.github.io/urco/) · [Manual de instrucciones (PDF)](manual.pdf)
+### [Jugar ahora](https://oscarblancogonzalez.github.io/urco/) · [Manual de instrucciones (PDF)](manual.pdf) · [GitHub](https://github.com/oscarblancogonzalez)
 
 ## La historia
 
@@ -23,6 +23,7 @@ La culpa era del rey. Así que el rey salió solo, con el puñal de su padre, y 
 | ![A Santa Compaña](img/compana.jpg) | ![Monte Viso](img/viso.jpg) |
 | ![Fisterra](img/fisterra.jpg) | ![El mapa](img/mapa.jpg) |
 | ![A Loba, segunda fase de la Raíña Lupa](img/loba.jpg) | ![La forja del mouro](img/forja.jpg) |
+| ![Una carta del bestiario](img/carta.jpg) | ![La estantería de leyendas](img/libros.jpg) |
 
 ## Qué tiene
 
@@ -37,7 +38,8 @@ La culpa era del rey. Así que el rey salió solo, con el puñal de su padre, y 
 - **Treinta y cuatro criaturas** de la tradición gallega: meigas, ánimas, trasgos, mouros, la Peeira dos lobos, la Orcavella y la Santa Compaña.
 - **Banda sonora orquestal con coro y voz solista**, con letra propia en gallego.
 - Tres niveles de arma y cuatro armas secundarias, cada una con su gesto: **runa, disco solar, lanza y queimada**. Además, pasadizos secretos, reliquias, claves y **dos finales**.
-- Bestiario, reto de jefes contrarreloj y tres niveles de dificultad.
+- **Bestiario en cartas de rol**, con la historia de cada criatura, y una **estantería de leyendas** que se completa al vencer a cada guardián.
+- Reto de jefes contrarreloj y tres niveles de dificultad.
 
 | | |
 | --- | --- |
@@ -66,6 +68,15 @@ El idioma se cambia en **Opciones → Idioma**. Las teclas se pueden cambiar en 
 
 El número sale en la portada y en el menú, abajo a la derecha.
 
+**2.1** (28 de diciembre de 2026)
+
+- Se elige idioma nada más entrar.
+- Bestiario en cartas, con la historia de cada criatura. La primera vez que ves una, su carta asoma arriba.
+- Cada guardián deja caer su libro: su leyenda, animada, se completa al vencerlo.
+- La pantalla ya no sube y baja con cada salto.
+- Escenas de la historia repasadas con los dibujos nuevos, y barcos redibujados.
+- Enlace a GitHub en el menú y debajo del juego.
+
 **2.0** (27 de diciembre de 2026)
 
 - Un poder por cada guardián vencido.
@@ -86,8 +97,9 @@ El número sale en la portada y en el menú, abajo a la derecha.
 
 1. Sube todos los archivos de esta carpeta a la raíz del repositorio.
 2. Entra en **Settings → Pages**. En *Source* elige **Deploy from a branch**, rama **main** y carpeta **/ (root)**. Guarda.
-3. En un par de minutos el juego estará en `https://USUARIO.github.io/urco/`.
-4. Cambia `USUARIO` por tu nombre de usuario en el enlace de «Jugar ahora» de este archivo.
+3. En un par de minutos el juego estará en `https://oscarblancogonzalez.github.io/urco/`.
+
+Para poner una versión nueva basta con volver a subir los archivos encima de los antiguos.
 
 ## Para curiosos
 
