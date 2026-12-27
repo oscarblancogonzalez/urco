@@ -6,6 +6,8 @@
 
 Videojuego de acción y plataformas en píxel, gótico y gallego. Se juega gratis en el navegador, con teclado o con mando.
 
+**Versión 2.0** · En castellano, gallego e inglés · *Dispoñible en galego* · *Available in English*
+
 ### [Jugar ahora](https://USUARIO.github.io/urco/) · [Manual de instrucciones (PDF)](manual.pdf)
 
 ## La historia
@@ -17,17 +19,24 @@ La culpa era del rey. Así que el rey salió solo, con el puñal de su padre, y 
 | | |
 | --- | --- |
 | ![A Fraga](img/fraga.jpg) | ![A Coca](img/coca.jpg) |
+| ![O Ceo](img/ceo.jpg) | ![O Tronante](img/tronante.jpg) |
 | ![A Santa Compaña](img/compana.jpg) | ![Monte Viso](img/viso.jpg) |
 | ![Fisterra](img/fisterra.jpg) | ![El mapa](img/mapa.jpg) |
+| ![A Loba, segunda fase de la Raíña Lupa](img/loba.jpg) | ![La forja del mouro](img/forja.jpg) |
 
 ## Qué tiene
 
-- **Siete tierras** muy distintas, cinco de ellas en el orden que quieras. Cada una con sus propias piezas: setas que rebotan, norias, piedras de luna, campanas que calman el mar, pasillos a oscuras y una marea negra que te persigue torre arriba.
-- **Seis duelos** con criaturas viejas a mitad de camino y **veintiún trisqueles** de oro escondidos.
-- **Siete guardianes**, desde el Lobishome hasta una Coca que ocupa la pantalla entera.
+- **Siete tierras** largas y muy distintas, cinco de ellas en el orden que quieras. Cada una con sus piezas: setas que rebotan, norias, piedras de luna, campanas que calman el mar, una vagoneta sin freno, un alud y una marea negra que te persigue torre arriba.
+- **Un vuelo** a lomos del cuervo de Lug, desde el mar de nubes hasta el ojo de la tormenta.
+- **Ocho guardianes**, desde el Lobishome hasta una Coca que ocupa la pantalla entera. Varios cambian a mitad del combate.
+- **Ocho poderes**, uno por guardián vencido: embestida de lobo, doble salto, planeo, ánimas que persiguen, un rayo…
+- **Una forja** en el mapa, que mejora el equipo con óbolos y con el hierro de siete cofres escondidos.
+- **Segunda vuelta** con las criaturas cambiadas de sitio.
+- **Nueve duelos** con criaturas viejas a mitad de camino y **veintiún trisqueles** de oro escondidos.
 - **Leyendas animadas**: antes de cada combate, lo que cuenta la gente. Después, la verdad.
-- **Treinta criaturas** de la tradición gallega: meigas, ánimas, trasgos, mouros y la Santa Compaña.
-- Tres niveles de arma, cuatro armas secundarias, pasadizos secretos, reliquias, claves y **dos finales**.
+- **Treinta y cuatro criaturas** de la tradición gallega: meigas, ánimas, trasgos, mouros, la Peeira dos lobos, la Orcavella y la Santa Compaña.
+- **Banda sonora orquestal con coro y voz solista**, con letra propia en gallego.
+- Tres niveles de arma y cuatro armas secundarias, cada una con su gesto: **runa, disco solar, lanza y queimada**. Además, pasadizos secretos, reliquias, claves y **dos finales**.
 - Bestiario, reto de jefes contrarreloj y tres niveles de dificultad.
 
 | | |
@@ -43,12 +52,35 @@ La culpa era del rey. Así que el rey salió solo, con el puñal de su padre, y 
 | J | A / ✕ | Saltar |
 | H | X, B / □, ○ | Espada (mantener para girar) |
 | W + H | Y / △ | Arma secundaria |
+| W + S | LB, RB / L1, R1 | Cambiar de arma secundaria |
+| J en el aire | A / ✕ | Segundo salto y planeo, cuando tengas esos poderes |
+| S + J en el aire | Abajo + saltar | Embestida del lobo, cuando la tengas |
 | S + J | Abajo + saltar | Esquivar. En el último instante, el golpe siguiente hace el doble de daño |
 | S + H en el aire | Abajo + espada | Golpe de caída |
 | Enter, Esc o P | Start | Pausa |
 | M | | Sonido |
 
-Las teclas se pueden cambiar en **Opciones → Configurar teclas** o en **Pausa → Controles**.
+El idioma se cambia en **Opciones → Idioma**. Las teclas se pueden cambiar en **Opciones → Configurar teclas** o en **Pausa → Controles**.
+
+## Versiones
+
+El número sale en la portada y en el menú, abajo a la derecha.
+
+**2.0** (27 de diciembre de 2026)
+
+- Un poder por cada guardián vencido.
+- Segundas fases del Lobishome, la Raíña Lupa y la Santa Compaña.
+- Juego en castellano, gallego e inglés.
+- La forja del mouro y siete cofres de hierro.
+- Enemigos que se protegen y se curan entre ellos.
+- La Moura, la Raíña Lupa, la Santa Compaña y Xerión, dibujados de nuevo.
+- Segunda vuelta.
+- Esgrima nueva: Breogán carga, da la zancada y corta con todo el cuerpo, y los golpes se encadenan.
+- Armas secundarias nuevas, con animaciones propias.
+- Opción de destellos suaves.
+- Costa da Morte: al bajar de la barca de piedra ya no hay que esperar a que suba la marea para seguir.
+
+**1.x** Entregas anteriores, sin número.
 
 ## Publicarlo en GitHub Pages
 
@@ -59,8 +91,8 @@ Las teclas se pueden cambiar en **Opciones → Configurar teclas** o en **Pausa 
 
 ## Para curiosos
 
-Todo el juego está en `index.html`: gráficos, orquesta, niveles e historia se generan con JavaScript, sin motor ni archivos externos. La música cambia de intensidad según la vida del jefe. Para jugar sin conexión, descarga ese archivo y ábrelo con el navegador.
+Todo el juego está en `index.html`: gráficos, orquesta, voces, niveles e historia se generan con JavaScript, sin motor ni archivos externos. La música cambia de intensidad según la vida del jefe. Para jugar sin conexión, descarga ese archivo y ábrelo con el navegador.
 
-> **Aviso:** el juego tiene destellos y temblores de pantalla. Si tienes epilepsia fotosensible, consulta a tu médico antes de jugar.
+> **Aviso:** el juego tiene destellos y temblores de pantalla. Si tienes epilepsia fotosensible, consulta a tu médico antes de jugar. En **Opciones → Destellos y temblor** se pueden suavizar, no quitar del todo.
 
 Las criaturas vienen de la tradición popular gallega. La historia que las une es inventada para este juego.
